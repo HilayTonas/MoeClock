@@ -1,5 +1,5 @@
 // MoeClock — a desktop clock built from animated number GIFs.
-// Copyright (C) 2026 desuintegral
+// Copyright (C) 2026 zerftein
 // SPDX-License-Identifier: GPL-2.0-or-later
 
 import Clutter from 'gi://Clutter';
