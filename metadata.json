@@ -1,0 +1,10 @@
+{
+  "uuid": "moeclock@desuintegral.github.io",
+  "name": "MoeClock",
+  "description": "A desktop clock made from animated pixel-art GIF digits. Shows the time (and optionally seconds and the date) as looping number animations on the primary monitor, and can be dragged anywhere with the mouse.",
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.moeclock",
+  "version": 1
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.moeclock"
+          path="/org/gnome/shell/extensions/moeclock/">
+    <key name="scale" type="d">
+      <default>1.0</default>
+      <range min="0.5" max="2.5"/>
+      <summary>Clock scale</summary>
+      <description>Multiplier applied to the automatically chosen digit size.</description>
+    </key>
+    <key name="show-seconds" type="b">
+      <default>false</default>
+      <summary>Show seconds</summary>
+      <description>Display a seconds pair next to the hours and minutes.</description>
+    </key>
+    <key name="show-date" type="b">
+      <default>true</default>
+      <summary>Show date</summary>
+      <description>Display the current date below the clock.</description>
+    </key>
+    <key name="blink-colon" type="b">
+      <default>true</default>
+      <summary>Blink the colon</summary>
+      <description>Alternate the brightness of the colon dots every second.</description>
+    </key>
+    <key name="show-backdrop" type="b">
+      <default>true</default>
+      <summary>Show backdrop</summary>
+      <description>Draw a translucent rounded panel behind the clock.</description>
+    </key>
+    <key name="x" type="i">
+      <default>-1</default>
+      <summary>Horizontal position</summary>
+      <description>Distance in pixels from the left edge of the primary monitor. A negative value centers the clock horizontally.</description>
+    </key>
+    <key name="y" type="i">
+      <default>-1</default>
+      <summary>Vertical position</summary>
+      <description>Distance in pixels from the top edge of the primary monitor. A negative value centers the clock vertically.</description>
+    </key>
+    <key name="clock-format" type="s">
+      <default>'system'</default>
+      <choices>
+        <choice value="system"/>
+        <choice value="24h"/>
+        <choice value="12h"/>
+      </choices>
+      <summary>Clock format</summary>
+      <description>Whether to follow the system clock format or force 24-hour or 12-hour time.</description>
+    </key>
+  </schema>
+</schemalist>
