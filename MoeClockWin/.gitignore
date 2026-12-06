@@ -1,0 +1,10 @@
+# Build output
+MoeClock.exe
+
+# Local settings and diagnostics
+settings.json
+error.log
+selftest.log
+
+# Self-test previews
+preview*.png
