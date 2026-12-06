@@ -11,7 +11,7 @@ GNOME Shell и проигрывается точно с исходными за�
 ## Установка
 
 ```sh
-git clone https://github.com/desuintegral/MoeClock.git \
+git clone https://github.com/codezimazewz/MoeClock.git \
   ~/.local/share/gnome-shell/extensions/moeclock@desuintegral.github.io
 gnome-extensions enable moeclock@desuintegral.github.io
 ```

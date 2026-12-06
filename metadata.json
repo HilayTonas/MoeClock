@@ -6,5 +6,6 @@
     "50"
   ],
   "settings-schema": "org.gnome.shell.extensions.moeclock",
+  "url": "https://github.com/codezimazewz/MoeClock",
   "version": 1
 }
