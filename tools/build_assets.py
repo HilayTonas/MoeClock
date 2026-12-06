@@ -12,12 +12,13 @@ DIGITS = "0123456789"
 
 
 def main() -> int:
+    root = Path(__file__).resolve().parent.parent
+
     if len(sys.argv) > 1:
         source = Path(sys.argv[1]).expanduser()
     else:
-        source = Path.home() / "Documents" / "rule34 numbers gif"
+        source = root / "assets" / "source"
 
-    root = Path(__file__).resolve().parent.parent
     frames_dir = root / "assets" / "frames"
     manifest_path = root / "assets" / "digits.json"
 
